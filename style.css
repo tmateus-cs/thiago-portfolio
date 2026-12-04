@@ -40,10 +40,70 @@ body {
   font-weight: bold;
 }
 
-.logo-red {
+.cor-vermelha {
   color: #ff2a55;
 }
 
-.logo-roxo {
+.cor-roxo {
   color: #b000ff;
+}
+
+.inicio {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 80px 60px;
+}
+
+.inicio-txt {
+  width: 45%;
+}
+
+.inicio-txt h1 {
+  font-size: 65px;
+  line-height: 1.1;
+  margin-bottom: 10px;
+}
+
+.inicio-txt h3 {
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 15px;
+  color: #dddddd;
+}
+.inicio-txt p {
+  color: #cccccc;
+  line-height: 1.5;
+}
+
+.inicio-txt a {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 25px;
+  border: 1px solid #b000ff;
+  border-radius: 20px;
+  color: #ffffff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.inicio-txt a:hover {
+  background-color: #b000ff33;
+}
+
+.inicio-txt span {
+  background: linear-gradient(to right, #ff2a55, #b000ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.inicio-img {
+  max-width: 45%;
+  mix-blend-mode: lighten;
+}
+
+.inicio-img img {
+  width: 100%;
+  height: auto;
 }
