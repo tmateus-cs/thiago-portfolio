@@ -331,3 +331,119 @@ body {
   transform: translateY(-5px);
   opacity: 1;
 }
+
+/* Ajuste da Reponsividade da Página */
+
+/* Tablets e Dispositivos até 900px*/
+@media (max-width: 900px) {
+  .topo {
+    padding: 20px 30px;
+  }
+
+  .inicio {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 60px 30px;
+    gap: 40px;
+  }
+
+  .inicio-txt {
+    width: 100%;
+  }
+
+  .inicio-txt h1 {
+    font-size: 48px;
+  }
+
+  .inicio-img {
+    max-width: 65%;
+  }
+
+  .sobre {
+    padding: 40px 30px;
+  }
+
+  .card-sobre {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 25px;
+    gap: 25px;
+  }
+
+  .habilidades,
+  .projetos {
+    padding: 60px 30px;
+  }
+}
+
+/* Telefones até 600px */
+@media (max-width: 600px) {
+  .topo {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .menu ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .menu a {
+    padding: 5px 10px;
+    font-size: 14px;
+  }
+
+  .inicio {
+    padding: 40px 20px;
+  }
+
+  .inicio-txt h1 {
+    font-size: 36px;
+  }
+
+  .inicio-txt h3 {
+    font-size: 18px;
+  }
+
+  .inicio-img {
+    max-width: 85%;
+  }
+
+  .sobre {
+    padding: 40px 20px;
+  }
+
+  .sobre-img img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .sobre-txt h2,
+  .habilidades h2,
+  .projetos h2 {
+    font-size: 28px;
+  }
+
+  .habilidades,
+  .projetos {
+    padding: 50px 20px;
+  }
+
+  .card-hab {
+    width: 130px;
+    padding: 20px 15px;
+  }
+
+  .card-projeto {
+    width: 100%;
+  }
+
+  .rodape {
+    flex-direction: column-reverse;
+    gap: 20px;
+    text-align: center;
+    padding: 30px 20px;
+  }
+}
