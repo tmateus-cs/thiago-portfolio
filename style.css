@@ -110,6 +110,17 @@ body {
   height: auto;
 }
 
+.botao {
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+.botao:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(176, 0, 255, 0.2);
+}
+
 .sobre {
   padding: 60px;
   display: flex;
@@ -152,4 +163,59 @@ body {
 
 .sobre span {
   color: #ff2a55;
+}
+
+.habilidades {
+  padding: 80px 60px;
+  text-align: center;
+  border-bottom: 3px solid;
+  border-image: linear-gradient(to right, #ff2a55, #b000ff) 1;
+}
+
+.habilidades h2 {
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: #ffffff;
+}
+
+.grade-habilidades {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card-hab {
+  background-color: #15101d;
+  border: 2px solid #3d005a;
+  border-radius: 15px;
+  padding: 25px 20px;
+  width: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+.card-hab:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(176, 0, 255, 0.2);
+}
+
+.card-hab img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.card-hab p {
+  color: #ffffff;
+  font-weight: 500;
+  font-size: 16px;
 }
