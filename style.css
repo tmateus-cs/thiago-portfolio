@@ -3,7 +3,9 @@
   padding: 0px;
   box-sizing: border-box;
 }
-
+html {
+  scroll-behavior: smooth;
+}
 body {
   background-color: #0d0a12;
   color: #ffffff;
@@ -39,7 +41,9 @@ body {
 
 .menu a.ativo {
   border-radius: 20px;
-  background: linear-gradient(#600000);
+  background: linear-gradient(to right, #ff2a5533, #b000ff33);
+  border: 1px solid #600000;
+  color: #ffffff;
 }
 .logo {
   font-size: 24px;
@@ -58,7 +62,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-around;
-  padding: 80px 60px;
+  padding: 140px 60px 80px 60px;
   border-bottom: 3px solid;
   border-image: linear-gradient(to right, #ff2a55, #b000ff) 1;
 }
@@ -109,10 +113,13 @@ body {
 .inicio-img {
   max-width: 45%;
   mix-blend-mode: lighten;
+  display: flex;
+  justify-content: center;
 }
 
 .inicio-img img {
   width: 100%;
+  max-width: 350px;
   height: auto;
 }
 
@@ -402,7 +409,9 @@ body {
   }
 
   .inicio {
-    padding: 40px 20px;
+    padding: 120px 20px 40px 20px;
+    flex-direction: column-reverse;
+    text-align: center;
   }
 
   .inicio-txt h1 {
@@ -414,7 +423,8 @@ body {
   }
 
   .inicio-img {
-    max-width: 85%;
+    max-width: 100%;
+    margin-bottom: 20px;
   }
 
   .sobre {
@@ -422,6 +432,7 @@ body {
   }
 
   .sobre-img img {
+    max-width: 250px;
     width: 120px;
     height: 120px;
   }
