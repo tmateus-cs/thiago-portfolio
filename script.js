@@ -1,6 +1,9 @@
+/* Busca e guarda na memória todos os elementos "<section>" da página e todos os links "<a>" que estão dentro do menu de navegação, para que o código consiga manipulá-los depois.*/
 const secoes = document.querySelectorAll("section");
 const itensMenu = document.querySelectorAll(".menu a");
 
+/*O evento de rolagem monitora o movimento da página em tempo real para calcular a posição exata do scroll em relação às seções, aplicando um ajuste para compensar o menu fixo. 
+A lógica identifica qual seção está visível na tela naquele momento, remove o destaque do menu e acende automaticamente o link correspondente à seção atual. */
 window.addEventListener("scroll", () => {
   let posicaoAtual = window.scrollY;
 
