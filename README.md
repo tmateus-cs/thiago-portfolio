@@ -1,47 +1,20 @@
 # thiago-portfolio
 
-# 🚀 Portfólio Pessoal - Thiago Mateus
+# 💻 Portfólio Pessoal - Thiago Mateus
 
-Portfólio académico pessoal desenvolvido de raiz, focado em apresentar a minha trajetória como estudante de Ciência da Computação, projetos desenvolvidos e competências técnicas. O projeto adota uma identidade visual moderna em **dark mode**, com detalhes em neon (vermelho/rosa e roxo) e um design totalmente responsivo.
+Este projeto é um portfólio web pessoal desenvolvido do zero, utilizando apenas tecnologias fundamentais da web (HTML5, CSS3 e JavaScript puro), sem o uso de frameworks externos. Ele conta com uma identidade visual moderna em _dark mode_ com detalhes em neon e layout totalmente responsivo para computadores, tablets e celulares.
 
----
+## 🎯 Objetivo
 
-## 🛠️ Tecnologias e Tecnologias Utilizadas
+O objetivo principal do site é centralizar e apresentar a minha trajetória acadêmica como estudante de Ciência da Computação, funcionando como uma vitrine profissional para exibir minhas habilidades técnicas, meus projetos desenvolvidos (como a Calculadora e a Lista de Tarefas em C#) e facilitar o contato direto com recrutadores e outros desenvolvedores.
 
-O projeto foi construído utilizando tecnologias web fundamentais (Vanilla), sem o uso de frameworks externos, garantindo total controlo sobre a performance e o código base:
+## 🛠️ Ferramentas usadas
 
-### 1. HTML5 (Estrutura)
+- **HTML5:** Estruturação semântica das seções da página (`Início`, `Sobre`, `Habilidades`, `Projetos` e `Rodapé`).
+- **CSS3:** Estilização completa, uso de Flexbox para alinhamento de layouts, efeitos visuais com gradientes neon, transições suaves e _Media Queries_ para responsividade em diferentes tamanhos de tela.
+- **JavaScript:** Implementação de interatividade através da manipulação do DOM, criando o sistema de _Scroll Spy_ que detecta a seção visível durante a rolagem e destaca automaticamente o item correspondente no menu fixo.
+- **Git e GitHub:** Versionamento de código e hospedagem online através do GitHub Pages.
 
-- **Marcação Semântica:** Utilização de tags estruturais (`header`, `main`, `section`, `footer`) para melhor acessibilidade e SEO.
-- **Secções principais:**
-  - `Início`: Apresentação pessoal e chamada para ação (_call to action_).
-  - `Sobre Mim`: Breve biografia académica e profissional acompanhada de imagem de perfil.
-  - `Habilidades`: Grade visual organizada com os ícones das tecnologias dominadas (HTML, CSS, JavaScript, Python, C# e SQL Server).
-  - `Projetos`: Vitrine interativa com cartões dos principais desenvolvimentos (Portfólio, Calculadora e Lista de Tarefas).
-  - `Rodapé`: Links diretos para redes sociais (GitHub, LinkedIn, Instagram, WhatsApp) e contacto por e-mail.
+## 👨‍💻 Autor
 
-### 2. CSS3 (Estilização e Design)
-
-- **Identidade Visual:** Paleta de cores personalizada com fundo escuro (`#0d0a12`), cartões em tom contrastante (`#15101d`) e destaques em gradiente neon (`#ff2a55` e `#b000ff`).
-- **Layouts Modernos:** Uso intensivo de **Flexbox** para alinhamentos fluidos e centralização de elementos.
-- **Efeitos e Transições:** Transições suaves de _hover_ (`transform: translateY` e sombras com efeito de brilho/glow).
-- **Bordas em Gradiente:** Aplicação avançada de `background-origin` e `background-clip` para contornos com gradiente linear nos cartões de projetos.
-- **Responsividade (Media Queries):** Adaptação completa de layouts para tablets e telemóveis, garantindo que o menu, as imagens e os cartões se reajustem perfeitamente a diferentes ecrãs.
-
-### 3. JavaScript (Interatividade)
-
-- **Cabeçalho Fixo & Scroll Suave:** Menu fixo no topo com rolagem suave (`scroll-behavior: smooth`) ao navegar pelas secções.
-- **Scroll Spy dinâmico:** Monitorização da posição do scroll na página através de eventos do DOM (`window.scrollY`) para detetar a secção visível no momento e atualizar automaticamente a classe `.ativo` no menu de navegação.
-
----
-
-## 📂 Estrutura de Ficheiros
-
-```text
-thiago-portfolio/
-│
-├── index.html       # Página principal estruturada em HTML5
-├── style.css        # Folha de estilos e regras de responsividade
-├── script.js        # Lógica de interatividade (Scroll Spy)
-└── imgs/            # Pasta contendo os ícones e imagens do projeto
-```
+Desenvolvido por **Thiago Mateus** — Estudante de Ciência da Computação.
